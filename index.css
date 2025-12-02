@@ -1,0 +1,98 @@
+/* background img*/
+body {
+  background-image: url("../webprogram2/_\ \(14\).jpeg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+/* mystery button */
+button {
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  padding: 15px 32px;
+  text-align: center;
+  font-size: 16px;
+  cursor: pointer;
+  position: fixed;
+  right: 0%;
+  top: 0%;
+  font-family:"Bebas Neue", sans-serif;
+}
+/* affects */
+button:hover{
+    background-color: rgb(149, 149, 255);
+    transition: 3s;
+}
+
+h1 {
+color: rgb(255, 255, 255);
+font-family: "BBH Sans Bogle", sans-serif;
+text-align: center;
+font-size: 100px;
+}
+/* imported fonts */
+.bbh-sans-bogle-regular {
+  font-family: "BBH Sans Bogle", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+  word-spacing: 3px;
+}
+.bebas-neue-regular {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* word decor */
+h2 {
+    color: white;
+    font-family: "BBH Sans Bogle", sans-serif;
+    text-align: center;
+    font-size: 60px;
+}
+p {
+    color: white;
+    padding: 10px;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: x-large;
+    margin: 80px;
+    margin-bottom: 50px;
+}
+/* image sizing */
+.img1 {
+ width: 400px;
+ height: 475px;
+}
+/* spacing between image and text */
+.top{
+    display: flex;
+    
+}
+/* image scroll; learned off of w3schools */
+div.scroll {
+  background-color: #000000;
+  overflow: auto;
+  white-space: nowrap;
+  padding: 10px;
+}
+
+div.scroll img {
+  padding: 10px;
+  width: 400px;
+ height: 475px;
+}
+.list{
+    color: white;
+    display: inline-block;
+    text-align: left;
+    font-family:"Bebas Neue", sans-serif;
+    font-size: 50px;
+    
+}
+.list:hover{
+    color: blue;
+}
+/* center list */
+.songs{
+    text-align: center;
+}
